@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="atividadenuvem.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.63370775"
+     inkscape:cx="407.12773"
+     inkscape:cy="417.38483"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect17"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,20.817618,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,7.7500994,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect16"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect15"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,18.552365,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path17"
+       style="fill:#b3b3b3;fill-opacity:0.155303;stroke:#6a6a6a;stroke-width:4.27107;stroke-opacity:0.5"
+       d="m 133.24026,46.236088 c -15.88383,1.266848 -28.01766,17.599686 -27.31689,36.770188 0.1205,3.293257 0.62327,6.549924 1.49348,9.67502 C 100.34387,79.456853 87.946249,71.911642 75.001034,72.95303 c -19.446811,1.564077 -34.30255,21.73454 -33.44444,45.4094 0.782779,21.5945 14.463483,39.22904 32.147173,41.43797 3.904073,14.87994 15.327806,24.92883 28.172293,24.78173 10.40412,-0.11899 19.9749,-6.94255 25.14117,-17.92411 6.16207,6.98942 14.32598,10.77508 22.75083,10.54966 12.70792,-0.34009 24.07126,-9.70833 29.03479,-23.93717 0.39675,0.009 0.79362,0.002 1.19034,-0.002 15.91661,-0.4262 28.63685,-16.23737 28.63709,-35.59575 l -0.11418,-3.13224 c -1.40021,-19.283587 -15.21489,-33.673475 -31.10084,-32.395848 -4.73602,0.381057 -9.32484,2.156323 -13.37126,5.172801 0.27095,-1.937493 0.40722,-3.898876 0.40739,-5.863688 l -0.11418,-3.10433 C 162.93692,59.2337 149.12401,44.970374 133.24034,46.237002 Z m -32.13341,37.425243 c -4.176477,-7.671034 2.12036,-0.73433 2.86768,3.015178 -0.27913,-3.845319 0.99461,-7.99026 -2.86768,-3.015178 z"
+       sodipodi:nodetypes="ccccccscccccccccccccc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.87777px;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#28170b;fill-opacity:1;stroke:none;stroke-width:2.265;stroke-opacity:0.5"
+       id="text24"
+       transform="matrix(0.69156939,-0.69156939,0.69156939,0.69156939,-61.941793,111.62682)"><textPath
+         xlink:href="#path25"
+         id="textPath25"><tspan
+           id="tspan24"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS';fill:#28170b;fill-opacity:1;stroke:none;stroke-width:2.265">&quot;Onde as ideias encontram o seu caminho.&quot; </tspan><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS';fill:#28170b;fill-opacity:1;stroke:none;stroke-width:2.265"
+           id="tspan25" /></textPath></text>
+    <path
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:2.78346;stroke-opacity:0.5"
+       id="path25"
+       sodipodi:type="arc"
+       sodipodi:cx="-92.348343"
+       sodipodi:cy="-156.70248"
+       sodipodi:rx="50.347073"
+       sodipodi:ry="32.637753"
+       sodipodi:start="0"
+       sodipodi:end="6.195105"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="m -42.00127,-156.70248 a 50.347073,32.637753 0 0 1 -49.238516,32.62984 50.347073,32.637753 0 0 1 -51.406814,-31.19294 50.347073,32.637753 0 0 1 46.974736,-34.00347 50.347073,32.637753 0 0 1 53.47542,29.69554"
+       transform="matrix(-0.99428491,0.10675912,-0.18199646,-0.98329919,0,0)" />
+  </g>
+</svg>
